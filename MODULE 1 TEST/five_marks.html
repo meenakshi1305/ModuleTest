@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="five_marks.css" />
+    <script type="module" src="form.js"></script>
+    <title>5 Marks Question</title>
+  </head>
+  <style></style>
+  <body>
+    <!-- TN SKILL DEVELOPMENT CORPORATION B2025/034/4543-3705 - WEB DEVELOPER MODULE I EXAM -->
+    <!-- 1) Create a responsive navigation bar
+Must contain Home, About, Services, Contact
+Navbar should collapse into a hamburger menu below 600px width.
+Use HTML + CSS (media queries only).  -->
+    <div class="container">
+      <div class="heading">
+        <h1>Meenakshi's Navigation Bar</h1>
+      </div>
+      <div class="navigationBar">
+        <i class="fa-regular fa-menu"></i>
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="service.html">Service</a>
+        <a href="contacts.html">Contact</a>
+      </div>
+      <div>
+        <h2>WELCOME TO MY DANCE SCHOOL</h2>
+      </div>
+      <!-- 2) Create a form with validation using JavaScript
+Form must contain:
+ Name
+ Email
+ Password
+Validation rules:
+ Name must be non-empty
+ Password must be min 6 characters
+Show error messages dynamically using JS. -->
+ <form action="" id="form">
+      <h2>Register Form</h2>
+      <h4>enter your personal details!</h4>
+      <p>
+        <b>Name</b>
+        <input type="text" id="name" placeholder="Enter Name" required />
+        <p id="nameErr" class="error"></p>
+      </p>
+        <b>Email ID:</b>
+        <input type="email" id="email" placeholder="Enter EmailId"  required/>
+        <p id="emailErr" class="error"></p>
+      </p>
+      <b>Email ID:</b>
+        <input type="email" id="email" placeholder="Enter EmailId" required />
+        <p id="emailErr" class="error"></p>
+      </p>
+      <button id="Submit">Submit</button>
+    </form>
+    <!-- 4) Build a simple image slider
+Use JavaScript
+Slider should auto-change every 3 seconds
+Should have Next and Previous buttons -->
+ <div class="banner">
+        <img src="../KRITISILVERS/assets/bannerA.webp" alt="Kriti Silvers" />
+        <img src="../KRITISILVERS/assets/bannerB.webp" alt="Kriti Silvers" />
+        <img src="../KRITISILVERS/assets/bannerC.jpg" alt="Kriti Silvers" />
+      </div>
+    </div>
+  </body>
+</html>

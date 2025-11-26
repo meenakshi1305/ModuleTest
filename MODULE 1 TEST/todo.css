@@ -1,0 +1,280 @@
+/* MAIN CONTAINER */
+.productContainer {
+  max-width: 1000px;
+  margin: auto;
+  padding: 30px;
+  font-family: "Poppins", sans-serif;
+  animation: fadeIn 0.7s ease;
+}
+
+.productContainer h2 {
+  font-size: 32px;
+  font-weight: 700;
+  text-align: center;
+  color: #3b0764; /* deep purple accent */
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* FORM SECTION - GLASS EFFECT */
+.productForm {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+  padding: 25px;
+  border-radius: 16px;
+
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+
+  transition: 0.3s ease;
+}
+
+.productForm input,
+.productForm textarea {
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+
+  background: #f8fafc;
+  box-shadow: inset 0 0 4px rgba(0, 0, 0, 0.07);
+}
+
+.productForm input:focus,
+.productForm textarea:focus {
+  outline: none;
+  border: 2px solid #2563eb;
+}
+
+/* ADD BUTTON */
+.addBtn , .Logout {
+  grid-column: span 2;
+  width: 180px;
+  padding: 12px;
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  justify-self: center;
+  font-size: 17px;
+  font-weight: 600;
+  transition: 0.3s ease;
+  box-shadow: 0 4px 10px rgba(37, 99, 235, 0.4);
+}
+
+.addBtn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(37, 99, 235, 0.6);
+}
+
+/* PRODUCT CARD GRID */
+.productCards {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+/* CARD */
+.productCard {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 15px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  transition: 0.3s ease;
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+}
+
+.productCard:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+/* IMAGE */
+.productCard img {
+  width: 100%;
+  height: 190px;
+  border-radius: 14px;
+  object-fit: cover;
+}
+
+/* TITLE & DESCRIPTION */
+.productCard h3 {
+  margin: 10px 0 6px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.price {
+  font-size: 17px;
+  font-weight: bold;
+  color: #16a34a;
+  margin-bottom: 5px;
+}
+
+.desc {
+  font-size: 14px;
+  color: #475569;
+  line-height: 1.4;
+  margin-bottom: 12px;
+}
+
+/* BUTTONS */
+.actions {
+  margin-top: 12px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.editBtn,
+.delBtn {
+  padding: 8px 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 13.5px;
+  transition: 0.2s ease;
+}
+
+/* EDIT BUTTON */
+.editBtn {
+  background: #2563eb;
+  color: white;
+  box-shadow: 0 4px 10px rgba(37, 99, 235, 0.3);
+}
+
+.editBtn:hover {
+  background: #1e40af;
+  transform: scale(1.05);
+}
+
+/* DELETE BUTTON */
+.delBtn {
+  background: #dc2626;
+  color: white;
+  box-shadow: 0 4px 10px rgba(220, 38, 38, 0.3);
+}
+
+.delBtn:hover {
+  background: #b91c1c;
+  transform: scale(1.05);
+}
+
+/* FADE IN ANIMATION */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* Whole page background */
+.todo-page {
+  min-height: 100vh;
+  padding: 30px;
+  background: linear-gradient(135deg, #f8f9ff, #e8f0ff, #f3faff);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* Main Card */
+.todo-card {
+  width: 420px;
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 25px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+/* Fade animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Heading */
+.todo-card h2 {
+  text-align: center;
+  color: #3a4fcf;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+/* Inputs */
+.todo-card input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #cdd4ff;
+  margin-bottom: 15px;
+  outline: none;
+  transition: 0.2s;
+}
+
+.todo-card input:focus {
+  border-color: #6c8bff;
+  box-shadow: 0 0 5px rgba(108, 139, 255, 0.4);
+}
+
+/* Buttons */
+.todo-btn {
+  width: 100%;
+  padding: 12px;
+  background: #4b63ff;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.todo-btn:hover {
+  background: #374de3;
+}
+
+/* List Box */
+.todo-item {
+  background: #f3f4ff;
+  padding: 14px;
+  border-radius: 10px;
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Action buttons */
+.action-btn {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.edit-btn {
+  background: #ffa94d;
+  color: white;
+}
+
+.delete-btn {
+  background: #ff5f5f;
+  color: white;
+}
